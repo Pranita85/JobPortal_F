@@ -44,7 +44,7 @@ a.black {
 }
 
 a.primary {
-  color: #002244 !important;
+  color: #0F172A !important;
 }
 
 .background {
@@ -77,7 +77,7 @@ a.primary {
   padding: 5px;
   border-radius: 0.45rem;
   color: white;
-  background-color: #fb4f14;
+  background-color: #2563EB;
 }
 .logo_right {
   padding-top: 1.8rem;
@@ -89,13 +89,13 @@ a.primary {
 .logo_right .Candidate_login_btn {
   padding: 10px;
   border-radius: 0.45rem;
-  background-color: #fb4f14;
+  background-color: #2563EB;
   margin-right: 0.5rem;
 }
 .logo_right .Recruiter_login_btn {
   padding: 10px;
   border-radius: 0.45rem;
-  background-color: #002244;
+  background-color: #0F172A;
 }
 label > a {
   text-decoration: none;
@@ -159,7 +159,7 @@ label > a :hover {
   justify-content: center;
   align-items: center;
   border-radius: 10px;
-  background-color: #fb4f14;
+  background-color: #2563EB;
   color: white;
   font-size: 14px;
 }
@@ -176,7 +176,7 @@ label > a :hover {
 /* Navbar */
 header.navbar {
   height: 80px;
-  background-color: #002244;
+  background-color: #0F172A;
 }
 header .navbar-nav {
   padding: 9px;
@@ -194,7 +194,7 @@ ul.navbar-nav li.nav-item a {
   color: white !important;
 }
 ul.navbar-nav li.nav-item.active a {
-  color: #fb4f14 !important;
+  color: #2563EB !important;
 }
 .navbar button.myBtn-light {
   margin: 0 1.25rem;
@@ -213,7 +213,7 @@ section.section {
 
 .sidenav {
   overflow: auto;
-  background-color: #002244;
+  background-color: #0F172A;
   padding-top: 20px;
   color: white;
   width: 300px;
@@ -259,7 +259,7 @@ label.large-label {
   font-weight: 700;
   font-size: 20px;
   line-height: 24px;
-  color: #002244;
+  color: #0F172A;
 }
 .job-row {
   align-items: center;
@@ -287,12 +287,12 @@ label.large-label {
 .coffee_mug_background {
   height: 100vh;
   overflow: hidden;
-  background-image: linear-gradient(
-      to right,
-      rgba(0, 34, 68, 0.5),
-      rgba(0, 34, 68, 0.5)
+  background-image:
+    linear-gradient(
+      rgba(15, 23, 42, 0.55),
+      rgba(15, 23, 42, 0.55)
     ),
-    url('../assets/coffee-mug.jpg');
+    url('../assets/career7.jpeg');
   background-repeat: no-repeat;
   background-size: cover;
   background-attachment: fixed;
@@ -332,21 +332,21 @@ label.large-label {
   font-family: 'Montserrat';
 }
 .font_sub_heading_color {
-  color: #002244;
+  color: #0F172A;
   text-transform: uppercase;
 }
 .base_button {
-  background-color: #fb4f14;
+  background-color: #2563EB;
   border: none;
 }
 
 #check:checked::before {
-  color: #fb4f14;
-  border: #fb4f14;
+  color: #2563EB;
+  border: #2563EB;
 }
 
 .myBtn {
-  background-color: #fb4f14;
+  background-color: #2563EB;
   border: none;
   border-radius: 5px;
   color: white;
@@ -358,7 +358,7 @@ label.large-label {
 }
 .myBtn-light {
   box-sizing: border-box;
-  background-color: #fb4f14;
+  background-color: #2563EB;
   border: none;
   border-radius: 5px;
   color: white;
@@ -368,7 +368,7 @@ label.large-label {
 }
 a.color-text,
 a.color-text:hover {
-  color: #fb4f14;
+  color: #2563EB;
 }
 
 .btn-sec {
@@ -393,7 +393,7 @@ a.color-text:hover {
   cursor: pointer;
 }
 .btn-sec.btn-red {
-  background: #fb4f14;
+  background: #2563EB;
 }
 .btn-sec.btn-black {
   background: #191d34;
@@ -411,7 +411,7 @@ div.centerCandidate {
   font-family: 'Montserrat';
   font-style: normal;
   padding: 15px;
-  background-color: #002244;
+  background-color: #0F172A;
   color: white;
   border-radius: 10px;
   line-height: 0.75;
